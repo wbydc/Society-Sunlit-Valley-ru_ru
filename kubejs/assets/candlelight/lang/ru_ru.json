@@ -1,0 +1,19 @@
+{
+  "block.candlelight.chocolate_box": "Романтическая шоколадная коробка",
+  "entity.minecraft.villager.candlelight.cook": "Мастер-культиватор",
+  "block.candlelight.cooking_pot": "Кастрюля для приготовления пищи",
+  "advancement.candlelight.cooking_pot": "Мастер семян",
+  "advancement.candlelight.cooking_pot.desc": "Создайте и поместите мастерский котел для приготовления пищи",
+  "block.candlelight.acacia_drawer": "Ящик из акации в деревенском стиле",
+  "block.candlelight.bamboo_drawer": "Деревенский бамбуковый ящик",
+  "block.candlelight.birch_drawer": "Ящик из березы в деревенском стиле",
+  "block.candlelight.cherry_drawer": "Ящик из вишни в деревенском стиле",
+  "block.candlelight.crimson_drawer": "Деревенский малиновый ящик",
+  "block.candlelight.dark_oak_drawer": "Ящик из темного дуба в деревенском стиле",
+  "block.candlelight.drawer": "Деревенский ящик",
+  "block.candlelight.jungle_drawer": "Деревенский ящик \"Джунгли\"",
+  "block.candlelight.mangrove_drawer": "Ящик в деревенском стиле \"Мангровая роща\"",
+  "block.candlelight.oak_drawer": "Ящик из дуба в деревенском стиле",
+  "block.candlelight.spruce_drawer": "Ящик из ели в деревенском стиле",
+  "block.candlelight.warped_drawer": "Деревенский деформированный ящик"
+}

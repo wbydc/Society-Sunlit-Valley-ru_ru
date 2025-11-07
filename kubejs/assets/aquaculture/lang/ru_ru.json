@@ -1,0 +1,15 @@
+{
+  "item.aquaculture.iron_hook": "Крюк Ловца Крабов",
+  "item.aquaculture.diamond_hook": "Делюкс Крюк Ловца Крабов",
+  "item.aquaculture.redstone_hook": "Желейный Крюк",
+  "aquaculture.iron_hook.tooltip.title" : "Ловля Приманок",
+  "aquaculture.iron_hook.tooltip.desc" : "50% шанс ловить Приманки для Ловушек на Крабов",
+  "aquaculture.diamond_hook.tooltip.title" : "Супер Ловля Приманок",
+  "aquaculture.diamond_hook.tooltip.desc" : "25% шанс ловить Делюкс Приманки для Ловушек на Крабов",
+  "aquaculture.redstone_hook.tooltip.title" : "Ловля Желе",
+  "aquaculture.redstone_hook.tooltip.desc" : "+10% шанс ловить 1-2 Желе",
+  "aquaculture.light_hook.tooltip.title" : "Свет",
+  "item.aquaculture.nether_star_hook": "Крюк Нептуния",
+  "aquaculture.nether_star_hook.tooltip.title" : "Поиск Реликвий",
+  "aquaculture.nether_star_hook.tooltip.desc" : "4% шанс ловить Реликвии, увеличенная удача"
+}

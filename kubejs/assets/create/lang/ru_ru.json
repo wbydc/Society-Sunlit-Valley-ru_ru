@@ -1,0 +1,9 @@
+{
+  "advancement.create.diving_suit_lava.desc": "Попытка погрузиться в лаву с помощью иридиевого снаряжения для подводного плавания",
+  "block.create.netherite_backtank": "Лавастойкий резервуар",
+  "item.create.netherite_backtank": "Лавастойкий резервуар",
+  "item.create.netherite_backtank_placeable": "Размещаемый Лавастойкий резервуар",
+  "item.create.netherite_diving_boots": "Лавастойкие сапоги для дайвинга",
+  "item.create.netherite_diving_helmet": "Лавастойкий шлем для дайвинга",
+  "item.create.netherite_diving_helmet.tooltip.summary": "Вместе с _Лавастойким резервуаром_ это может защитить вас от _экстремальной жары_. Для обеспечения эффективности _ноги и ступни_ тоже должны быть покрыты _Лавастойким_."
+}

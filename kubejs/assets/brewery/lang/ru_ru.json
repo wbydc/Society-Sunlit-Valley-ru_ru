@@ -1,0 +1,10 @@
+{
+  "entity.brewery.hanging_rope": "Подвесной гибкий канат",
+  "entity.brewery.rope_collision": "Гибкий канат",
+  "entity.brewery.rope_knot": "Узел из гибкой веревки",
+  "item.brewery.rope": "Гибкий канат",
+  "advancement.brewery.place_netherite_brewingstation": "Усиленный пивовар",
+  "advancement.brewery.place_netherite_brewingstation.desc": "Создайте и разместите Усиленную станцию пивоварения",
+  "block.brewery.netherite_brewingstation": "Усиленная пивная станция",
+  "tooltip.brewery.beer_quality": "Рейтинг эффекта: %s"
+}

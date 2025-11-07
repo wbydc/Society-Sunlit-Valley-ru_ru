@@ -1,0 +1,10 @@
+{
+  "block.farmingforblockheads.fertilized_farmland_rich": "УДАЛЕНО - больше не функционирует. Перерыв на новое удобрение!",
+  "block.farmingforblockheads.fertilized_farmland_healthy": "УДАЛЕНО - больше не функционирует. Перерыв на новое удобрение!",
+  "block.farmingforblockheads.fertilized_farmland_stable": "УДАЛЕНО - больше не функционирует",
+  "block.farmingforblockheads.fertilized_farmland_rich_stable": "УДАЛЕНО - больше не функционирует. Перерыв на новое удобрение!",
+  "block.farmingforblockheads.fertilized_farmland_healthy_stable": "УДАЛЕНО - больше не функционирует. Перерыв на новое удобрение!",
+  "item.farmingforblockheads.red_fertilizer": "УДАЛЕНО - Переделать в новое удобрение",
+  "item.farmingforblockheads.green_fertilizer": "УДАЛЕНО - Переделать в новое удобрение",
+  "item.farmingforblockheads.yellow_fertilizer": "УДАЛЕН - больше не нужен/не работает"
+}

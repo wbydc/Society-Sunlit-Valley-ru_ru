@@ -1,0 +1,18 @@
+{
+  "item.farmersdelight.glow_berry_custard": "Ягодный заварной крем \"Апельсиновое сияние",
+  "item.farmersdelight.sweet_berry_cookie": "Печенье с личи",
+  "item.farmersdelight.sweet_berry_cheesecake_slice": "Кусочек личи-чизкейка",
+  "block.farmersdelight.sweet_berry_cheesecake": "Чизкейк из личи",
+  "item.farmersdelight.nether_salad": "Салат из неземных драконов",
+  "item.farmersdelight.melon_juice": "Сливово-мелоновый сок",
+  "item.farmersdelight.honey_cookie": "Звездное печенье",
+  "block.farmersdelight.rich_soil": "Грибная почва",
+  "block.farmersdelight.rich_soil_farmland": "Грибная почва Фермерские угодья",
+  "farmersdelight.advancement.get_rich_soil": "Грибная еда",
+  "farmersdelight.advancement.get_rich_soil.desc": "В грибной почве растут колонии, если их посадить сверху!",
+  "block.farmersdelight.rope": "Фермерский канат",
+  "farmersdelight.advancement.harvest_ropelogged_tomato.desc": "Подвесьте несколько фермерских веревок над урожаем помидоров, чтобы они стали выше.",
+  "item.farmersdelight.minced_beef": "Сырая говяжья котлета",
+  "item.farmersdelight.netherite_knife": "Иридиевый нож",
+  "farmersdelight.advancement.obtain_netherite_knife.desc": "Потратьте целый иридиевый слиток, чтобы улучшить свой нож! Или уйдите с кухни."
+}

@@ -1,0 +1,16 @@
+{
+  "block.vintagedelight.pepper_jam_jar": "Консервированный перц в банке",
+  "item.vintagedelight.pepper_jam_mason_jar": "Консервированный перц в банке",
+  "item.vintagedelight.pepper_jam_bottle": "Консервированный перц в бутылке",
+  "item.vintagedelight.gearo_berry_mason_jar": "Консервированные ягоды Gearo в банке",
+  "item.vintagedelight.gearo_berry_jam_bottle": "Консервированные ягоды Gearo в бутылке",
+  "item.vintagedelight.sweet_berry_mason_jar": "Консервированные сладкие ягоды в банке",
+  "item.vintagedelight.sweet_berry_jam_bottle": "Консервированные сладкие ягоды в бутылке",
+  "item.vintagedelight.glow_berry_mason_jar": "Консервированные светящиеся ягоды в банке",
+  "item.vintagedelight.glow_berry_jam_bottle": "Консервированные светящиеся ягоды в бутылке",
+  "vintagedelight.advancement.get_jam_item": "Консервирование",
+  "vintagedelight.advancement.get_jam_item.desc": "Сделайте консервированные продукты",
+  "vintagedelight.advancement.get_vinegar_item.desc": "Заквасьте консервы в уксус",
+  "item.vintagedelight.deluxe_burger": "Бургер \"Эмма\"",
+  "block.vintagedelight.peanut_crop": "УДАЛЕНО! Приобретайте семена арахиса у мастера-культиватора!"
+}

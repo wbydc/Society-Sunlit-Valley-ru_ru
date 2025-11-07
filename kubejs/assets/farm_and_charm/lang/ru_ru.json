@@ -1,0 +1,11 @@
+{
+  "advancement.farm_and_charm.place_water_sprinkler": "Разбрызгивать и рассыпать",
+  "advancement.farm_and_charm.place_water_sprinkler.desc": "Разместить гидратор на ферме",
+  "block.farm_and_charm.water_sprinkler": "УДАЛЕНО - Ремесло в алмазном спринклере",
+  "item.farm_and_charm.fertilizer": "Питательные вещества для растений",
+  "tooltip.farm_and_charm.thankyou_1": "Украшение фермы",
+  "tooltip.farm_and_charm.thankyou_2": "При размещении:",
+  "tooltip.farm_and_charm.thankyou_3": "Спасибо за игру \"Ферма и очарование\"!",
+  "tooltip.farm_and_charm.thankyou_4": "Дает вам чувство гордости и удовлетворения",
+  "block.farm_and_charm.onion_crop": "УДАЛЕНО! Приобретайте семена лука на рынке!"
+}

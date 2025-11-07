@@ -1,0 +1,22 @@
+{
+  "block.toms_storage.ts.inventory_connector": "Коннектор инвентаря - будет удален в 4.0!",
+  "block.toms_storage.ts.storage_terminal": "Терминал хранения - будет удален в 4.0!",
+  "block.toms_storage.ts.trim": "Отделка инвентаря - будет удалена в 4.0!",
+  "block.toms_storage.ts.painted_trim": "Отделка инвентаря - будет удалена в 4.0!",
+  "block.toms_storage.ts.open_crate": "Открытый ящик - будет удален в версии 4.0!",
+  "block.toms_storage.ts.inventory_cable": "Кабель инвентаря - будет удален в 4.0!",
+  "block.toms_storage.ts.inventory_cable_framed": "Кабель инвентаря в рамке - будет удален в 4.0!",
+  "block.toms_storage.ts.inventory_cable_connector": "Разъем для кабеля инвентаря - будет удален в версии 4.0!",
+  "block.toms_storage.ts.inventory_cable_connector_filtered": "Инвентарный кабельный коннектор (отфильтрованный) - будет удален в 4.0!",
+  "block.toms_storage.ts.inventory_proxy": "Инвентарный прокси - будет удален в 4.0!",
+  "block.toms_storage.ts.crafting_terminal": "Терминал крафтинга - будет удален в 4.0!",
+  "block.toms_storage.ts.inventory_hopper_basic": "Основной бункер инвентаря - будет удален в 4.0!",
+  "block.toms_storage.ts.level_emitter": "Излучатель уровня - будет удален в 4.0!",
+  "block.toms_storage.ts.inventory_cable_connector_framed": "Разъем для кабеля инвентаря (в рамке) - будет удален в 4.0!",
+  "item.toms_storage.ts.paint_kit": "Набор для рисования - будет удален в версии 4.0!",
+  "item.toms_storage.ts.wireless_terminal": "Беспроводной терминал - будет удален в версии 4.0!",
+  "item.toms_storage.ts.adv_wireless_terminal": "Расширенный беспроводной терминал - будет удален в версии 4.0!",
+  "item.toms_storage.ts.item_filter": "Фильтр предметов - будет удален в версии 4.0!",
+  "item.toms_storage.ts.polymorphic_item_filter": "Полиморфный фильтр предметов - будет удален в 4.0!",
+  "item.toms_storage.ts.tag_item_filter": "Фильтр элементов тега - будет удален в версии 4.0!"
+}

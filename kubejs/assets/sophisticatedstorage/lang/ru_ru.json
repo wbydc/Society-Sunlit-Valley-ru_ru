@@ -1,0 +1,15 @@
+{
+  "block.sophisticatedstorage.netherite_barrel": "%s%sИридиевый ствол",
+  "block.sophisticatedstorage.limited_netherite_barrel_1": "Ограниченный %s%sIridium Barrel I",
+  "block.sophisticatedstorage.limited_netherite_barrel_2": "Ограниченный %s%sIridium Barrel II",
+  "block.sophisticatedstorage.limited_netherite_barrel_3": "Ограниченный %s%sIridium Barrel III",
+  "block.sophisticatedstorage.limited_netherite_barrel_4": "Ограниченный %s%sIridium Barrel IV",
+  "block.sophisticatedstorage.netherite_chest": "%s%sИридиевый сундук",
+  "item.sophisticatedstorage.netherite_shulker_box": "Иридиевый ящик для шультера",
+  "block.sophisticatedstorage.netherite_shulker_box": "Иридиевый ящик для шультера",
+  "item.sophisticatedstorage.basic_to_netherite_tier_upgrade": "Повышение уровня с базового до уровня Iridium",
+  "item.sophisticatedstorage.copper_to_netherite_tier_upgrade": "Повышение уровня с медного до иридиевого",
+  "item.sophisticatedstorage.iron_to_netherite_tier_upgrade": "Повышение уровня от железа до иридия",
+  "item.sophisticatedstorage.gold_to_netherite_tier_upgrade": "Повышение уровня с золотого до иридиевого",
+  "item.sophisticatedstorage.diamond_to_netherite_tier_upgrade": "Повышение уровня с алмазного до иридиевого"
+}
